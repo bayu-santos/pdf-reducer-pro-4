@@ -62,3 +62,4 @@ Set a hard floor for image DPI in the preferences on day one, around 150 for sca
 PDF Reducer Pro 4 is a commercial product of its respective developer. Windows is a trademark of Microsoft Corporation. Features and behavior described here reflect the version in use at the time of this interview.
 
 <!-- m:58e387f678 -->
+
